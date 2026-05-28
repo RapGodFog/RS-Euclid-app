@@ -1,0 +1,4 @@
+cd "c:\Users\shifT\ReedSolomon" && javac -encoding UTF-8 -d out src/gf/*.java src/rs/*.java src/ui/*.java
+javac -encoding UTF-8 -d out src/gf/*.java src/rs/*.java src/ui/*.java
+cd "c:\Users\shifT\ReedSolomon" && javac -encoding UTF-8 -d out src/gf/*.java src/rs/*.java src/ui/*.java
+java -cp out ui.RsSwingApp
